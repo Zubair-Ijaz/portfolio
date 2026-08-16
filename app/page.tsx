@@ -17,6 +17,7 @@ import {
   X,
 } from "lucide-react";
 import { useEffect, useState } from "react";
+import DigitalTwin from "@/components/DigitalTwin";
 
 const experience = [
   {
@@ -349,6 +350,7 @@ export default function Home() {
           </footer>
         </div>
       </section>
+      <DigitalTwin />
     </main>
   );
 }
