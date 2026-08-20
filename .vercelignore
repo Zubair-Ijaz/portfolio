@@ -1,0 +1,5 @@
+.env
+.env*.local
+Profile.pdf
+tutorial.md
+review.md
